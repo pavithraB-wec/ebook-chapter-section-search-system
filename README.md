@@ -51,18 +51,6 @@ The main objective of this system is to create an intelligent search platform th
 | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) | Version Control |
 | ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) | Repository Hosting |
 
----
-
-## 🙏 Acknowledgements
-
-### Academic
-This project is built upon the hard work, support, and encouragement of many individuals and institutions. We would like to express our sincere gratitude to:
-
-- **Women's Engineering College, Lawspet** — For providing a supportive academic environment and the necessary resources to develop and complete this project.
-- **Information Science Department** — For providing guidance and foundational knowledge in Information Retrieval concepts and methodologies.
-- **Saravanan S** — For valuable mentorship, continuous encouragement, and technical guidance throughout the development of this project.
-- **Teammates** — Monika, Ranjini, and Tanushri for their collaboration, ideas, discussions, and contributions during the project development.
-
 ### Open Source
 This project also benefits from several excellent open-source tools and libraries:
 
